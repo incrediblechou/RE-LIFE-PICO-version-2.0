@@ -1,0 +1,161 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 686286754, guid: a2005d26a7dfb4db3952cf9ed3794675, type: 3}
+  m_Name: SpatialAdapterResourceData
+  m_EditorClassIdentifier: ByteDance.PICO.SpatialAdapter.Runtime.dll::ByteDance.PICO.SpatialAdapter.SpatialAdapterResourceData
+  SpatialEngineBundlePath: 
+  PrefabLookUps: []
+  TextureLookUps: []
+  MaterialLookUps:
+  - resource: {fileID: 2100000, guid: 025e735d29fbee34981bde0256b2d3b6, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\sold21.mat.glb
+  - resource: {fileID: 2100000, guid: ba47227f153d56d43ab870b8500f4c83, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\deal40.mat.glb
+  - resource: {fileID: 2100000, guid: 66d2b334734556c4685e4454dbd3b3b2, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\sold41.mat.glb
+  - resource: {fileID: 2100000, guid: ec2b34d0a4f35c346ad54611ebd41fc0, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\deal20.mat.glb
+  - resource: {fileID: 2100000, guid: 241f35fbef167ee45a8f384d445face9, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\end4.mat.glb
+  - resource: {fileID: 2100000, guid: 7345ac9b071663f448cd59c7cd02cbd9, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\bid41.mat.glb
+  - resource: {fileID: 2100000, guid: 9305446d52233bc478141d927e249b73, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\begin.mat.glb
+  - resource: {fileID: 2100000, guid: 01239e5bf44195c42b3b7e037d98e9b6, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\bid30.mat.glb
+  - resource: {fileID: 2100000, guid: ced54cd18a50e4d44ac929a5a0922ec7, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\item2.mat.glb
+  - resource: {fileID: 2100000, guid: ba855da458b937e4dbb3823bdf8e309a, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\story0.mat.glb
+  - resource: {fileID: 2100000, guid: 589c2eccddba44f45a45c782d0b51f47, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\deal21.mat.glb
+  - resource: {fileID: 2100000, guid: c47a1b8c7dbaa3d4db375b8beaaa7d6b, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\header.mat.glb
+  - resource: {fileID: 2100000, guid: d6a1e5c0f51942a4ab1a7db057a21046, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\deal10.mat.glb
+  - resource: {fileID: 2100000, guid: 71f3a82408711684aa797ea27d3a99f7, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\item3.mat.glb
+  - resource: {fileID: 2100000, guid: bd508e204be382046af7822f4dcae216, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\rim.mat.glb
+  - resource: {fileID: 2100000, guid: 87e11323c5648524f9f097a32c7ad1ab, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\deal11.mat.glb
+  - resource: {fileID: 2100000, guid: 6818636f074410a44b490b310497b9cb, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\item4.mat.glb
+  - resource: {fileID: 2100000, guid: 42ed4d34b7393a14da4890776d0377a7, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\bid10.mat.glb
+  - resource: {fileID: 2100000, guid: dc2e353cb1be652439d62a094952e2df, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\bid20.mat.glb
+  - resource: {fileID: 2100000, guid: c3acfd243e443f740a33b8ee7e26f2c6, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\tab20.mat.glb
+  - resource: {fileID: 2100000, guid: 1d5f1bf1d599fa54a9cffb6829a7d56b, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\deal30.mat.glb
+  - resource: {fileID: 2100000, guid: e8b7d898136d8cc46a8cf03e55027e4b, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\item0.mat.glb
+  - resource: {fileID: 2100000, guid: 6654989a0dea50f4689e7246f9c5f97b, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\bid31.mat.glb
+  - resource: {fileID: 2100000, guid: 0c10d0e382a076f4fb09ccf1f1bfad1a, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\sold40.mat.glb
+  - resource: {fileID: 2100000, guid: 719797ce8374089428e97aea4228b4ad, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\deal01.mat.glb
+  - resource: {fileID: 2100000, guid: 61f38f516003bb143be64b316770e87f, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\item1.mat.glb
+  - resource: {fileID: 2100000, guid: 53248fc8255c13e4fb13dfbe34296e1c, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\tab31.mat.glb
+  - resource: {fileID: 2100000, guid: bfdcdf8db15a1bf45899ed6935f290e6, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\sold20.mat.glb
+  - resource: {fileID: 2100000, guid: deeeba5c450d718428c0d26998ff63aa, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\end5.mat.glb
+  - resource: {fileID: 2100000, guid: e7e0e8ee1647bee439620f5193e8610d, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\sold31.mat.glb
+  - resource: {fileID: 2100000, guid: 6f7cea6c0d5eb724dad3981dd666bd35, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\tab01.mat.glb
+  - resource: {fileID: 2100000, guid: 3a059670cfe28474a94926f5b349c95b, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\hint.mat.glb
+  - resource: {fileID: 2100000, guid: 8e920c85523c8b14f84e410470742ca3, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\tab11.mat.glb
+  - resource: {fileID: 2100000, guid: 2447dc3022c101a49aa0a9010fd9f318, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\bid11.mat.glb
+  - resource: {fileID: 2100000, guid: 1384a11e373f0d247ab25396e085d698, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\tab40.mat.glb
+  - resource: {fileID: 2100000, guid: 4699709cefe519b4f94daceebeaa4ded, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\deal31.mat.glb
+  - resource: {fileID: 2100000, guid: c5df86b1a29696047b96d61691b14907, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\tab21.mat.glb
+  - resource: {fileID: 2100000, guid: cc839b3e5d21f0f48aec9d7ae6cedc27, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\bid40.mat.glb
+  - resource: {fileID: 2100000, guid: e41e1dd14f490e046a7e55466274984d, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\sold01.mat.glb
+  - resource: {fileID: 2100000, guid: 5e5fdeb767aa8af40960b8bc0400ab92, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\sold10.mat.glb
+  - resource: {fileID: 2100000, guid: 9d35ee12b168caa4fad29918007b6b35, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\stamp.mat.glb
+  - resource: {fileID: 2100000, guid: 7bad231398b789a4e82f291126705fe9, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\stage.mat.glb
+  - resource: {fileID: 2100000, guid: fa0cb6ac04e69674b9bc1267ae5eb50c, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\handoff.mat.glb
+  - resource: {fileID: 2100000, guid: 01ee17acc6b81d044a60ab51848f91e6, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\bid21.mat.glb
+  - resource: {fileID: 2100000, guid: 3f24ddb28a0cf204287022840e5d5581, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\closed.mat.glb
+  - resource: {fileID: 2100000, guid: 94d68f2372a0dd54bb9510c003727ff4, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\tab10.mat.glb
+  - resource: {fileID: 2100000, guid: 22ff1790442dce54abfb4d36caaf149f, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\again.mat.glb
+  - resource: {fileID: 2100000, guid: 73bc1031b15923e4582cd13d5f8d6230, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\start.mat.glb
+  - resource: {fileID: 2100000, guid: 26b3cb1a235bf2f4eb964383535db6f5, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\story1.mat.glb
+  - resource: {fileID: 2100000, guid: 56e684c9b8d59034cb91971d602f4ad7, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\story4.mat.glb
+  - resource: {fileID: 2100000, guid: dc38438f8e4b6954787137109b90a477, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\exit.mat.glb
+  - resource: {fileID: 2100000, guid: d1448621bb82ad44d889d38e4f0d77c6, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\back.mat.glb
+  - resource: {fileID: 2100000, guid: a77e359d64a60a544a06413386dfec0e, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\end3.mat.glb
+  - resource: {fileID: 2100000, guid: d0be973229bd46c42b6a4fc84f6644f8, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\end1.mat.glb
+  - resource: {fileID: 2100000, guid: 285c5e5ce9b4d5c46983bbbebef5afda, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\heading.mat.glb
+  - resource: {fileID: 2100000, guid: 69444cc9279226a4ca8ee7e350145728, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\story2.mat.glb
+  - resource: {fileID: 2100000, guid: ce975ae8c897a0144ab40a163cf08b6b, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\tab00.mat.glb
+  - resource: {fileID: 2100000, guid: 4f9d0c252d2c6be45bb79c53f8bd0ccb, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\sold00.mat.glb
+  - resource: {fileID: 2100000, guid: 94f9c5c5d1537a24abadc68dd91bb269, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\plinth.mat.glb
+  - resource: {fileID: 2100000, guid: 2624a64da1e61c4488742c9499b54796, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\sold30.mat.glb
+  - resource: {fileID: 2100000, guid: afe34121fbb975248a19004b3687e987, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\end2.mat.glb
+  - resource: {fileID: 2100000, guid: 451f0c56bafa0294cbcf6cc4e56150f5, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\tab30.mat.glb
+  - resource: {fileID: 2100000, guid: 32fd01c44094b9640afadf51a186b6d8, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\bid01.mat.glb
+  - resource: {fileID: 2100000, guid: d1a68dfb94fac4644b6376ea669b1097, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\story3.mat.glb
+  - resource: {fileID: 2100000, guid: 044da782c64c5454f87b5b354ffd0d1c, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\bid00.mat.glb
+  - resource: {fileID: 2100000, guid: 1d1c36ac853d1ca4c994ce831c06ec73, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\tab41.mat.glb
+  - resource: {fileID: 2100000, guid: 79a04f576ee37d645b2555965ef46abe, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\deal00.mat.glb
+  - resource: {fileID: 2100000, guid: 2eec2677b8987e94d874e4abbd0d123a, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\sold11.mat.glb
+  - resource: {fileID: 2100000, guid: abcc43e3c4b04f94f9f266dc865a1723, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\deal41.mat.glb
+  - resource: {fileID: 2100000, guid: 8d60985b286f4ee40afac2dee95ec280, type: 2}
+    path: SpatialAdapterExport\Assets\Relife\Generated\end0.mat.glb
+  ShaderGraphLookUps: []
+  ShaderGraphResourcePaths: []
+  DefaultSpatialCameraConfiguration: {fileID: 11400000, guid: 892f5bd9e63fe3b43ada979f928cf2a9, type: 2}
